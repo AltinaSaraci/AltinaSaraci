@@ -19,34 +19,21 @@
   Math is one of them.
 </p>
 
-<h3 align="center">Selected Projects</h3>
+## my projects
 
-<table width="100%">
-  <tr>
-    <td width="50%" valign="top">
-      <strong>TrustMeBro</strong><br/>
-      <sub><code>TypeScript</code> · <code>Node.js</code> · <code>Discord.js</code> · <code>Prisma</code> · <code>SQLite</code></sub><br/><br/>
-      Custom Discord server bot built to automate workflows, run interactive mini-games, and handle event-driven API calls with thorough edge-case testing.
-    </td>
-    <td width="50%" valign="top">
-      <strong>MoodTrackerAPP</strong><br/>
-      <sub><code>Java</code> · <code>Kotlin</code> · <code>Android Studio</code> · <code>Git</code></sub><br/><br/>
-      Collaborative Android application allowing users to log daily moods, visualize emotional trends over time, and securely manage personal profiles.
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <strong>Libraria Dukagjini</strong><br/>
-      <sub><code>Web</code> · <code>Full-Stack</code></sub><br/><br/>
-      Semester software engineering project modeling an online bookstore platform and catalog system.
-    </td>
-    <td width="50%" valign="top">
-      <strong>Calculator</strong><br/>
-      <sub><code>UI</code> · <code>Core Logic</code></sub><br/><br/>
-      Desktop calculator application supporting standard arithmetic operations with a clean user interface.
-    </td>
-  </tr>
-</table>
+Here are some of the projects I am building (or done):
+
+<div align="center">
+
+| Project Name | Stack | Description |
+| :--- | :---: | :--- |
+| **TrustMeBot** | `TypeScript` / `SQLite` | Custom Discord bot for server automation, mini-games, and event-driven API calls |
+| **MoodTrackerAPP** | `Java` / `Kotlin` | Collaborative Android app to log daily moods, view emotional trends, and manage profiles |
+| **libraria-dukagjini** | `Full-Stack` | Semester software engineering project modeling an online bookstore platform |
+| **Calculator** | `Core Logic` | Simple calculator application with a clean user interface |
+| **...** | `...` | `...` |
+
+</div>
 
 <!--
 **AltinaSaraci/AltinaSaraci** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
