@@ -18,20 +18,36 @@
   I enjoy challenges, especially the ones that push me to think differently.<br/>
   Math is one of them.
 </p>
----
 
-### Selected Projects
+<h3 align="center">Selected Projects</h3>
 
-* **TrustMeBro** (`TypeScript`, `Node.js`, `Discord.js`, `Prisma`, `SQLite`)
-  Custom Discord server bot built to automate workflows, run interactive mini-games, and handle event-driven API calls with thorough edge-case testing.
-* **MoodTrackerAPP** (`Java`, `Kotlin`, `Android Studio`, `Git`)
-  Collaborative Android application allowing users to log daily moods, visualize emotional trends over time, and securely manage personal profiles.
-* **Libraria Dukagjini** (`Web / Full-Stack`)
-  Semester software engineering project modeling an online bookstore platform and catalog system.
-* **Vargu Dinamik** (`Java`)
-  Custom dynamic array data structure implementation built from scratch to practice memory resizing and algorithmic complexity.
-* **Calculator** (`UI & Core Logic`)
-  Desktop calculator application supporting standard arithmetic operations with a clean user interface.
+<table width="100%">
+  <tr>
+    <td width="50%" valign="top">
+      <strong>TrustMeBro</strong><br/>
+      <sub><code>TypeScript</code> · <code>Node.js</code> · <code>Discord.js</code> · <code>Prisma</code> · <code>SQLite</code></sub><br/><br/>
+      Custom Discord server bot built to automate workflows, run interactive mini-games, and handle event-driven API calls with thorough edge-case testing.
+    </td>
+    <td width="50%" valign="top">
+      <strong>MoodTrackerAPP</strong><br/>
+      <sub><code>Java</code> · <code>Kotlin</code> · <code>Android Studio</code> · <code>Git</code></sub><br/><br/>
+      Collaborative Android application allowing users to log daily moods, visualize emotional trends over time, and securely manage personal profiles.
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <strong>Libraria Dukagjini</strong><br/>
+      <sub><code>Web</code> · <code>Full-Stack</code></sub><br/><br/>
+      Semester software engineering project modeling an online bookstore platform and catalog system.
+    </td>
+    <td width="50%" valign="top">
+      <strong>Calculator</strong><br/>
+      <sub><code>UI</code> · <code>Core Logic</code></sub><br/><br/>
+      Desktop calculator application supporting standard arithmetic operations with a clean user interface.
+    </td>
+  </tr>
+</table>
+
 <!--
 **AltinaSaraci/AltinaSaraci** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
