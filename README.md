@@ -18,6 +18,20 @@
   I enjoy challenges, especially the ones that push me to think differently.<br/>
   Math is one of them.
 </p>
+---
+
+### Selected Projects
+
+* **TrustMeBro** (`TypeScript`, `Node.js`, `Discord.js`, `Prisma`, `SQLite`)
+  Custom Discord server bot built to automate workflows, run interactive mini-games, and handle event-driven API calls with thorough edge-case testing.
+* **MoodTrackerAPP** (`Java`, `Kotlin`, `Android Studio`, `Git`)
+  Collaborative Android application allowing users to log daily moods, visualize emotional trends over time, and securely manage personal profiles.
+* **Libraria Dukagjini** (`Web / Full-Stack`)
+  Semester software engineering project modeling an online bookstore platform and catalog system.
+* **Vargu Dinamik** (`Java`)
+  Custom dynamic array data structure implementation built from scratch to practice memory resizing and algorithmic complexity.
+* **Calculator** (`UI & Core Logic`)
+  Desktop calculator application supporting standard arithmetic operations with a clean user interface.
 <!--
 **AltinaSaraci/AltinaSaraci** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
